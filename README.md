@@ -23,11 +23,14 @@ End-to-end forensics lab analyzing an active phishing domain (`nortonbilling[.]c
 | **File Hash** | `N/A` | URL-only sample; no attachment present |
 
 ## Infrastructure & Attack Chain
+
 ```text
 [ Simulated Phishing Email ] -> [ hxxps://nortonbilling[.]com/ ]
                                           |
                                           v
 [ Cloudflare CDN/Proxy (AS 13335) ] -> [ Fake Billing Page (HTTP 200) ]
+```
+
 ## Step-by-Step Findings & Evidence
 
 ### Step 1 — Sample Acquisition

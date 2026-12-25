@@ -1,4 +1,3 @@
-# Phishing-Email-Forensics-Lab
 # Phishing Email Forensics & IOC Report
 
 ## Executive Summary
